@@ -1,1 +1,2 @@
 TIPO | Justificación corta
+GRAFOS | Debido a la existencia de relaciones complejas y analisis frecuente de conexiones indirectas

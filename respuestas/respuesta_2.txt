@@ -1,1 +1,2 @@
 TIPO | Justificación corta
+DOCUMENTAL | requiere una estructura variable, con esquemas que evolucionan

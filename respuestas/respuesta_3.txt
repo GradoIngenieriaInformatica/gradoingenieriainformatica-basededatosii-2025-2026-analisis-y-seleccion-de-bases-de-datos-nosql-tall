@@ -1,1 +1,2 @@
 TIPO | Justificación corta
+COLUMNAR | gran cantidad de lecturas por segundo
