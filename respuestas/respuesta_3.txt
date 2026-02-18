@@ -1,1 +1,1 @@
-TIPO | Justificación corta
+COLUMNARES | Diseñada para soportar altos flujos de escritura y organizar la información en familias, es la opción más robusta para gestionar históricos masivos y realizar análisis temporales ágiles.

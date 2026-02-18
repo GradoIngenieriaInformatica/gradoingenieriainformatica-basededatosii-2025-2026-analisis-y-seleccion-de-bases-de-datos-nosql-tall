@@ -1,1 +1,1 @@
-TIPO | Justificación corta
+CLAVE-VALOR | Su estructura de diccionario simple permite lecturas instantáneas mediante un identificador únicos, garantizando la máxima velocidad necesaria para validar credenciales y sesiones efímeras. 
