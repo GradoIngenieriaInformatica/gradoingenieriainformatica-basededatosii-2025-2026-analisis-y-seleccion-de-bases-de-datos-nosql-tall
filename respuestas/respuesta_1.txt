@@ -1,1 +1,1 @@
-TIPO | Justificación corta
+GRAFOS | Sistema basado en relaciones complejas entre usuarios y productos, donde es necesario analizar conexiones directas e indirectas para generar recomendaciones eficientes.

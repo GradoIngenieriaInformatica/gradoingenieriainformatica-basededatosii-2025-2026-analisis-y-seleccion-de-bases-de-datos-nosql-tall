@@ -1,1 +1,1 @@
-TIPO | Justificación corta
+COLUMNAR | Grandes volúmenes de logs con consultas cronológicas y agregaciones por ventanas de tiempo, optimizadas para análisis masivo y lectura intensiva.
