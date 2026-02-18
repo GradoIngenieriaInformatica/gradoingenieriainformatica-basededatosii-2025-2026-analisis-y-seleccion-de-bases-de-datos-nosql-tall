@@ -1,1 +1,1 @@
-TIPO | Justificación corta
+GRAFOS | por que estan basadas en relaciones y este problema requiere un analisis en base a las relaciones  productos, usuarios y patrones de compra.

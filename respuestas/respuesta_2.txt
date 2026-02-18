@@ -1,1 +1,1 @@
-TIPO | Justificación corta
+CLAVE VALOR | dado que requiere una respuesta muy rapida y los datos de sesiones son temporales asi que el guardar los datos en cache es la mejor opcion 
