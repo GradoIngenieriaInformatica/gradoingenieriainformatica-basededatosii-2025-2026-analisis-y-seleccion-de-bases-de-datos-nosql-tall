@@ -1,1 +1,1 @@
-TIPO | Justificación corta
+ CLAVE-VALOR | Ofrece la latencia más baja (acceso inmediato) al buscar por una clave única y permite la expiración automática de datos, perfecto para gestionar sesiones temporales.
