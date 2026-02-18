@@ -1,1 +1,4 @@
 TIPO | Justificación corta
+
+Tipo: base de datos relacional transaccional (Acid)
+Justificación corta: Porque una plataforma financiera necesita garantizar consistencia, atomicidad y durabilidad en las transacciones, algo fundamental en sistemas ACID, además de permitir posteriormente análisis histórico.

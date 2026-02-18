@@ -1,1 +1,4 @@
 TIPO | Justificación corta
+
+Tipo: base de datos orientada a grafos.
+Justificación corta: Porque este tipo de aplicación modela usuarios como nodos y relaciones como aristas, permitiendo analizar fácilmente conexiones, grados de separación y relaciones bidireccionales, algo que los grafos gestionan de forma más eficiente que las bases de datos relacionales tradicionales.
